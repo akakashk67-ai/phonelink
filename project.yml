@@ -1,0 +1,24 @@
+name: PhoneLink
+options:
+  bundleIdPrefix: com.akphonelink
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  PhoneLink:
+    type: application
+    platform: iOS
+    sources:
+      - App
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: PhoneLink
+        UILaunchScreen: {}
+        NSLocalNetworkUsageDescription: "Lets your Android phone connect to this iPhone over Wi-Fi."
+        NSBonjourServices:
+          - _http._tcp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.akphonelink.app
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
